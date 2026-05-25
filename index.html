@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simulador de Aquecimento Global</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌍 Simulador de Aquecimento Global</h1>
+
+    <div class="controls">
+
+      <div class="control">
+        <label>🌫️ Poluição: <span id="poluicaoValue">50</span>%</label>
+        <input type="range" id="poluicao" min="0" max="100" value="50">
+      </div>
+
+      <div class="control">
+        <label>🌳 Desmatamento: <span id="desmatamentoValue">50</span>%</label>
+        <input type="range" id="desmatamento" min="0" max="100" value="50">
+      </div>
+
+      <div class="control">
+        <label>♻️ Reciclagem: <span id="reciclagemValue">50</span>%</label>
+        <input type="range" id="reciclagem" min="0" max="100" value="50">
+      </div>
+
+    </div>
+
+    <div class="planet-area">
+      <div id="planet" class="planet"></div>
+    </div>
+
+    <div class="results">
+      <h2>📊 Resultados</h2>
+
+      <p>🌡️ Temperatura Global:
+        <span id="temperatura">0</span>°C
+      </p>
+
+      <p>🌊 Nível do Mar:
+        <span id="mar">0</span>%
+      </p>
+
+      <p>🌿 Qualidade Ambiental:
+        <span id="qualidade">0</span>%
+      </p>
+
+      <div id="message" class="message"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

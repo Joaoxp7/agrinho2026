@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #87ceeb, #dff6ff);
+  text-align: center;
+  color: #222;
+}
+
+.container {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.control {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+.planet-area {
+  margin: 40px 0;
+}
+
+.planet {
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, #2ecc71, #27ae60);
+  border-radius: 50%;
+  margin: auto;
+  transition: 0.5s;
+  box-shadow: 0 0 40px rgba(0,0,0,0.3);
+}
+
+.results {
+  background: white;
+  width: 350px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.message {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
